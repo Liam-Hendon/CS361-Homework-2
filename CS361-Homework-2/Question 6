@@ -1,0 +1,18 @@
+def tailFib(n):
+    a = 0
+    b = 1
+    if n == 0: 
+        return a
+    else:
+        return tailFib(n-1, b, a + b)
+    print(tailFib(6))
+
+def interFib(n):
+    a = 0
+    b = 1
+    while n > 0:
+        c = b
+        b = a + b
+        a = c
+    return a
+print(interFib(6))

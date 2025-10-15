@@ -1,0 +1,7 @@
+def innermost_test(n):
+    print(f"N = {n}")
+    if n <= 0:
+        return 0
+    return innermost_test(n-1) + 1
+
+innermost_test(3)
